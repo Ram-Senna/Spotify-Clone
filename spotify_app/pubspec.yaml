@@ -1,0 +1,63 @@
+name: spotify_app
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_svg: ^2.2.3
+  flutter_bloc: ^9.0.0
+  hydrated_bloc: ^10.0.0
+  path_provider: ^2.1.5
+  firebase_core:
+  firebase_auth:
+  get_it: ^9.2.1
+  dartz: ^0.10.1
+  cloud_firestore: 
+  audioplayers: ^5.2.1
+  audio_service: ^0.18.12
+  rxdart: ^0.27.7
+  on_audio_query: ^2.9.0
+  permission_handler: ^11.3.1
+  device_info_plus: ^10.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/fonts/
+    - assets/images/
+    - assets/vectors/
+    - assets/images/moon.png
+    - assets/images/sun.png
+    - assets/images/spotifylogo123.png
+    - assets/images/Union_top.png
+    - assets/images/Union_down.png
+    - assets/images/billie_auth.png
+    - assets/images/left.png
+    - assets/images/homeartistcard.png
+  fonts:
+    - family: Satoshi
+      fonts:
+        - asset: assets/fonts/Satoshi-Black.ttf
+          weight: 900
+        - asset: assets/fonts/Satoshi-Bold.ttf
+          weight: 600
+        - asset: assets/fonts/Satoshi-Light.ttf
+          weight: 300
+        - asset: assets/fonts/Satoshi-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Satoshi-Regular.ttf
+          weight: 400

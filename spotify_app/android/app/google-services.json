@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "612900104930",
+    "project_id": "spotify-ram-26-f7d36",
+    "storage_bucket": "spotify-ram-26-f7d36.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:612900104930:android:dafb8ba254777b2ccb0cbb",
+        "android_client_info": {
+          "package_name": "com.example.spotify_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRr7hoHrvwleGlQyhaEtj9koSqWjbeSHg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
